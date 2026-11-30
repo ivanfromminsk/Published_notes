@@ -23,11 +23,11 @@ Same as full layout rules but shorter. Like 2 projects, of made by key points
 ## Brochure
 Different layout: like on one big page on something different, by card for example
 
-# Portfolio components
+# Portfolio components (ниже это черновик из чата, мб оно и не понадобиться)
 ---
 
 
-# (примерный список)
+## (примерный список)
 - colors sample
 - fonts sample
 - 
@@ -48,7 +48,6 @@ Different layout: like on one big page on something different, by card for examp
 
 быстрая идея: может быть на странице обозначенов в какой части объяснения проекта мы находимся и что будет дальше. (типа шаг1 - 2 - 3 и вы на 2 выделено)
 
-# Other
 ## из чата про визуальный стиль:
 Вот это, на мой взгляд, самая важная часть.
 
