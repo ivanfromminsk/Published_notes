@@ -4,21 +4,29 @@ unlisted: true
 ---
 
 **
-# Portfolio Spreads
+# Portfolio Appearance
+---
+## Basic full
 - cover 
-	- pdf
-		Горизонтальная и более информативно-схематичная
+	- pdf `Горизонтальная и более информативно-схематичная`
 	- printed
 - contents
-	- 
-- introduction / about
-- CV / contact
-- разделители Urban / Public / Residential
-- project opening
-- project pages
-
+- CV
+	- introduction / bio `расширенная на разворот с фото`
+	- CV `короткая без развората, меньше графики`
+- Projects
+	- project opening `функция разделителей, текст описания`
+	- project pages `динамика и все такое`
+	- разделители Urban / Public / Residential `опционально`
+## Basic short
+Same as full layout rules but shorter. Like 2 projects, of made by key points
+## Brochure
+Different layout: like on one big page on something different, by card for example
 
 # Portfolio components
+---
+
+
 # конкретные моменты при оценке референсов (примерный список)
 - композиция разворота;
 - соотношение большого и малого изображения;
@@ -37,7 +45,7 @@ unlisted: true
 
 быстрая идея: может быть на странице обозначенов в какой части объяснения проекта мы находимся и что будет дальше. (типа шаг1 - 2 - 3 и вы на 2 выделено)
 
-
+# Other
 ## пример формулировки визуального стиля которую я хочу получить
 **Композиция:** асимметричная, но основанная на строгой сетке.  
 **Изображения:** одно доминирующее + несколько вторичных.  
