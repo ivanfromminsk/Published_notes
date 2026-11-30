@@ -25,10 +25,12 @@ Different layout: like on one big page on something different, by card for examp
 
 # Portfolio components
 ---
+
+
+# (примерный список)
 - colors sample
 - fonts sample
-
-# конкретные моменты при оценке референсов (примерный список)
+- 
 - композиция разворота;
 - соотношение большого и малого изображения;
 - работа с пустым пространством;
