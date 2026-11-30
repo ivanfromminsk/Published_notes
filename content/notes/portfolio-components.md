@@ -25,7 +25,8 @@ Different layout: like on one big page on something different, by card for examp
 
 # Portfolio components
 ---
-
+- colors sample
+- fonts sample
 
 # конкретные моменты при оценке референсов (примерный список)
 - композиция разворота;
