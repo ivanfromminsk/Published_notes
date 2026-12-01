@@ -15,6 +15,7 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 
 ## Concept
 [неопубликованная заметка]
+[неопубликованная заметка]
 
 Вопросы по нормативке:
 - 
