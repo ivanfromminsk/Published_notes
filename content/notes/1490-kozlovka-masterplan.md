@@ -19,10 +19,6 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 [1490 - ТЭПы_google sheet](https://docs.google.com/spreadsheets/d/16sdzXfcN2M5Zo3WNg7tngwo4U0Z-im7_dLRsPgw8Qiw/edit?usp=sharing)
 [[1490-parking-space-dimensions|1490 - Размеры парковочных мест]]
 
-Вопросы по нормативке:
-- 
-- 
-
 ## ArchiCAD file and model
 [неопубликованная заметка] - хз нужно ли, тк в битриксе есть
 
@@ -34,11 +30,6 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 -  
 - [ ] 
 - [ ] 
--  
-- [ ] 
-- [ ] 
-
-
 
 ### Что было бы полезно
 - цветовая палитра для схем и альбома в целом
