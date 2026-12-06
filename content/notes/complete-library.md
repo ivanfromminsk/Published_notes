@@ -26,6 +26,7 @@ unlisted: true
 
 ## Work/01 Index
 
+- [[302-positioning|302 Positioning]]
 - [[arch-moc|Arch MOC]]
 - [[zrobim-moc|Zrobim MOC]]
 
