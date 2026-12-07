@@ -48,8 +48,8 @@ unlisted: true
 - [[portfolio-check|Portfolio check & notes]]
 - [[portfolio-concept-2026|Portfolio concept 2026]]
 - [[portfolio-key-points|Portfolio concept by key points]]
+- [[portfolio-components|Portfolio layout]]
 - [[portfolio-materials|Portfolio необходимые материалы]]
-- [[portfolio-components|Portfolio сomponents list]]
 - [[architecture-job-notes|Some notes about architecture job]]
 - [[self-presentation-scenarios|Сценарии самопрезентации]]
 

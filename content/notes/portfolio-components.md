@@ -1,5 +1,5 @@
 ---
-title: Portfolio сomponents list
+title: Portfolio layout
 unlisted: true
 ---
 
@@ -22,6 +22,12 @@ unlisted: true
 Same as full layout rules but shorter. Like 2 projects, of made by key points
 ## Brochure
 Different layout: like on one big page on something different, by card for example
+
+# Layout
+---
+## Basic full
+- c
+
 
 # Portfolio components (ниже это черновик из чата, мб оно и не понадобиться)
 ---
