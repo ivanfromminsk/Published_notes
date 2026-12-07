@@ -25,6 +25,9 @@ Different layout: like on one big page on something different, by card for examp
 
 # Layout
 ---
+
+[неопубликованная заметка]
+
 ## Basic full
 - c
 
