@@ -30,13 +30,16 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 
 ## Project todo
 #### Meetings
-- [ ] Team meeting 12 30 ⏳ 2026-12-07 
+- [x] Team meeting 12 30 ⏳ 2026-12-07 ✅ 2026-12-07
 -  
 - [ ] 
 - [ ] 
 
 #### Model
-- [ ] 
+-  
+- [ ] Аксонометрия большая
+- [ ] Ракурсы с уровня земли
+- [ ] Детализировать (коммерция и тд)
 -  
 - [ ] 
 - [ ] 
