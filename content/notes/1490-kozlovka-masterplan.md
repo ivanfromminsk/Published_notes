@@ -18,6 +18,7 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 [[1490-parking-and-landscaping-standards-2026-12-01|1490 - Нормативы парковок и благоустройства на 2026-12-01]]
 [1490 - ТЭПы_google sheet](https://docs.google.com/spreadsheets/d/16sdzXfcN2M5Zo3WNg7tngwo4U0Z-im7_dLRsPgw8Qiw/edit?usp=sharing)
 [[1490-parking-space-dimensions|1490 - Размеры парковочных мест]]
+	[неопубликованная заметка]
 
 ## ArchiCAD file and model
 [неопубликованная заметка] - хз нужно ли, тк в битриксе есть
