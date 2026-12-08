@@ -33,7 +33,10 @@ title: ArchiCAD template
 
 ---
 ## Sources
-Based on the Archicad 27 default template and [Shoegnome Open Template](https://shoegnome.com/template/)
+ [Shoegnome Open Template](https://shoegnome.com/template/)
+ 
+
+Based on the Archicad 27 default template and
 
 Пару хороших статей на хабре по запросу в поиске архикад: 
 https://habr.com/ru/search/?q=archicad&target_type=posts&order=relevance
