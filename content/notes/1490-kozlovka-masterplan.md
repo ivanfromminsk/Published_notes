@@ -3,7 +3,7 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 ---
 
 ### Admin
-[[1490-project-retrospective-first-presentation|1490 project retrospective first presentation]]
+[неопубликованная заметка]
 
 ## Analisys
 [[1490-brief|1490 из ТЗ]]

@@ -16,7 +16,7 @@ unlisted: true
 
 # Notes
 - [неопубликованная заметка]
-- [[new-company-working-principles|Как себя вести в новой компании (тезисы после чата) 2026 09 14]]
+- [неопубликованная заметка]
 - [[urban-planning-study|Urban planning study]]
 - [[obsidian-teamwork-tool|Obsidian as teamwork tool]]
 
