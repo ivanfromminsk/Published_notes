@@ -6,10 +6,6 @@ unlisted: true
 # Complete library
 
 
-## Personal/01 Index
-
-- [[personal-moc|Personal MOC]]
-
 ## Personal/02 Areas/Collections
 
 - [[file-system-rules|File System Rules]]
