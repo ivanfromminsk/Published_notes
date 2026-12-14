@@ -4,6 +4,7 @@ title: 1490 Kozlovka - Masterplan Nizhny Novgorod
 
 ### Admin
 [неопубликованная заметка]
+[неопубликованная заметка]
 
 ## Analisys
 [[1490-brief|1490 из ТЗ]]
