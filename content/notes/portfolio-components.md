@@ -31,6 +31,12 @@ Different layout: like on one big page on something different, by card for examp
 ## Basic full
 - c
 
+### Fonts
+
+- Английский в приоритете, кириллица желательна. Lexend Deca — прежний выбор для латиницы, Montserrat — текущий вариант с кириллицей.
+- Ориентир — швейцарская типографика с плотным гротеском, крупными заголовками, компактными подписями и строгой сеткой.
+- Первый кандидат — [Inter](https://fonts.google.com/specimen/Inter), второй для сравнения — [Golos Text](https://fonts.google.com/specimen/Golos+Text). Оба с латиницей, кириллицей и лицензией OFL.
+- Перед выбором сравнить Inter, Golos Text и текущий Montserrat на одном заголовке, абзаце и мелкой подписи.
 
 # Portfolio components (ниже это черновик из чата, мб оно и не понадобиться)
 ---
