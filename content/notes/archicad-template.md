@@ -34,7 +34,7 @@ title: ArchiCAD template
 
 | place external drawing | ctrl + shift + /       |
 | ---------------------- | ---------------------- |
-| focus on selected      | F                      |
+| zoom to selection      | F                      |
 | multiple copy          | ctrl + shift + alt + D |
 
 
