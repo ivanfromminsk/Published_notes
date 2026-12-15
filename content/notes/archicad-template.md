@@ -25,7 +25,7 @@ title: ArchiCAD template
 
 ### techniques
 - Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
-
+- ProKit - addon from grafisoft website
 ### custom hotkeys
 
 | place external drawing | ctrl + shift + /       |
