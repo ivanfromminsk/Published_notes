@@ -22,10 +22,12 @@ title: ArchiCAD template
 - Установлен [ArchiBridge MCP](https://github.com/ayoubmep/archibridge-mcp), вместе с Tapir 1.7.3 для Archicad 29/30. Для установки использованы `uv` и отдельный Python; при ошибке поиска Python указали полный путь к его исполняемому файлу.
 	- использованный промпт для установки в чате:
 	- `Install ArchiBridge to connect Codex to my Archicad:  https://github.com/ayoubmep/archibridge-mcp  Follow INSTALL.md step by step, then tell me what to do next`
-
+### Addons/plugins
+- ProKit - addon [download from graphisoft website](https://www.graphisoft.com/en-us/downloads/add-ons/prokit/)
+- 
 ### techniques
 - Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
-- ProKit - addon from grafisoft website
+- 
 ### custom hotkeys
 
 | place external drawing | ctrl + shift + /       |
