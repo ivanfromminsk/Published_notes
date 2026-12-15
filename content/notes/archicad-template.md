@@ -28,9 +28,9 @@ title: ArchiCAD template
 ### techniques
 - Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
 ### Work Environment SetUp
-`WorkEnv_2026 12 15`
-- 
-### custom hotkeys
+`ArchiCAD30_EnvProfile_2026-12-15`
+- юзер преренсы и тд взято из старого, окна настроены
+#### custom hotkeys
 
 | place external drawing | ctrl + shift + /       |
 | ---------------------- | ---------------------- |
