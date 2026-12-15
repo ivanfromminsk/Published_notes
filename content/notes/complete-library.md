@@ -17,7 +17,6 @@ unlisted: true
 ## Personal/02 Areas/English + DE
 
 - [[english-tongue-twisters|Английские скороговорки]]
-- [[english-old-plan|Английский OLD]]
 - [[german-study-plan|Немецкий примерный план]]
 
 ## Work/01 Index
