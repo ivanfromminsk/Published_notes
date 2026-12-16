@@ -66,4 +66,4 @@ unlisted: true
 - [[urban-planning-study|Urban planning study]]
 - [[software-installers|Библиотека установщиков программ]]
 - [[urban-analysis-methodology|Про состав и порядок анализа]]
-- [[1-on-1-follow-up-theses|Тезисы по мотивам 1-on-1]]
+- [[1-on-1-follow-up-theses|Тезисы по мотивам 1-on-1 с HR 16 декабря]]
