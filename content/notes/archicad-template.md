@@ -41,6 +41,7 @@ title: ArchiCAD template
 ### quick notes
 - archicad layer should be empty
 - path should be relative
+- should create mtl set for 3d (paints, textures for pavement and so on, also transparent mtls of different colors for everything)
 
 ---
 ## Sources
