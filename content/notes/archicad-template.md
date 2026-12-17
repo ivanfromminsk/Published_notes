@@ -76,17 +76,19 @@ It is better not to store content in an Archicad file, keep it as small as possi
 	3. SI
 	4. SP
 2. Indexes in layer names
-	1. TEMP_              //objects are not needed at the moment, working on etc
-	2. TEST_               //used for testing: insolation, sizes, volume, etc
-	3. DWG_              //for import
-	4. IMG_               //for import
-	5. MARKER_ 
-	6. SP_
-		1. SP_Site       //relief, ground ets
-		2. SP_Land     //greenery, site objects
-		3. SP_Env
-	7. SA_
-	8. SI_
+	1. TEMP_ / WIP_ / TECH_             //objects are not needed at the moment, working on etc
+	2. TEST_               // used for testing: insolation, sizes, volume, etc
+	3. DWG_              // for import
+	4. IMG_               // for import
+	5. MOD_             // for linked modules & projects
+	6. MARKER_
+	7. SHEME_         // graphics for scheme
+	8. Layers for site plan
+		1. Site_       // relief, ground ets
+		2. Land_     // greenery, site objects
+		3. Env_        // environmental objects out of project zone
+	9. SA_
+	10. SI_
 3. Layers extensions
 4. 2D
 5. OBJ
