@@ -31,7 +31,7 @@ current status as of 2026-12-24
 # Template
 ---
 ### Work Environment SetUp
-`ArchiCAD30_EnvProfile_2026-12-15`
+`ArchiCAD30_EnvProfile_2026-12-24` - smth wrong with env import (workspace shifting a bit)
 #### custom hotkeys
 
 | place external drawing | ctrl + shift + /       |
