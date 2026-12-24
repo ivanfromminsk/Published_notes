@@ -12,7 +12,7 @@ title: ArchiCAD template
 ---
 ---
 # ArchiCAD version setup
-`ArchiCAD 30 build 3001 INT` //
+`ArchiCAD 30 build 3001 INT` downloaded from [rutraker](https://rutracker.org/forum/viewtopic.php?t=6921056)
 
 actual state for 2026 12 24
 
