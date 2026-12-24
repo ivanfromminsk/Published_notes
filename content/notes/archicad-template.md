@@ -12,7 +12,7 @@ title: ArchiCAD template
 ---
 ---
 # ArchiCAD version setup
-`ArchiCAD 30 build 3001 INT`
+`ArchiCAD 30 build 3001 INT` //
 
 actual state for 2026 12 24
 
