@@ -52,7 +52,14 @@ current status as of 2026-12-24
 ---
 ---
 [неопубликованная заметка]
-[неопубликованная заметка]
+
+## ArchiCAD template components list
+what should be set in ArchiCAD template
+
+1. Master layouts (general sizes with & without frame)
+	1. full frame
+	2. simple technical frame (just date, name, maybe some exort info)
+
 ## Some new ideas for work in ArchiCAD from 2026 12 +
 Получил пример проекта от Дмитрия и попросил у Виктора
 - [ ] напомнить еще раз Виктору про файл с рабочкой в архикаде
