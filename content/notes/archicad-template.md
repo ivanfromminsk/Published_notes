@@ -12,7 +12,8 @@ title: ArchiCAD template
 ---
 ---
 # ArchiCAD version
-`ArchiCAD 30 `
+2026 12 24
+`ArchiCAD 30 build 3001 INT`
 
 
 
