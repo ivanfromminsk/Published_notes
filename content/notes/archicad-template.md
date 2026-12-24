@@ -5,13 +5,13 @@ title: ArchiCAD template
 - [ ] Архикад, что не так погуглить, обновить заметку. составить план ⏳ 2026-12-24
 - [ ] скачать шаблон шагоне, томик посмотреть и другие погуглить ⏳ 2026-12-24
 - [ ] на рабочем пк в общем прибраться  ⏳ 2026-12-24
-	- [ ] Переустановить Архикад и плагины
+	- [x] Переустановить Архикад и плагины ✅ 2026-12-24
 	- [ ] в заметке отразить эту инфу о версии и всем что установлено к
 - [x] Настроить/сохранить рабочее окружение текущее ⏳ 2026-12-15 ✅ 2026-12-15
 
 ---
 ---
-# ArchiCAD version setup
+# ArchiCAD version SetUp
 ---
 current status as of 2026-12-24
 
@@ -26,10 +26,18 @@ current status as of 2026-12-24
 ### Addons/plugins/libs
 - ProKit - addon [download from graphisoft website](https://www.graphisoft.com/en-us/downloads/add-ons/prokit/)
 - [Monolith Migration Library](https://www.graphisoft.com/en-de/downloads/?section=monolith-template-and-library&localization=RUS&product=monolith-migration-library&platform=windows)
-- 
+- Goodies_Suite-30-INT-3000-1.0 - from the same archicad download
 
 # Template
 ---
+### Work Environment SetUp
+`ArchiCAD30_EnvProfile_2026-12-15`
+#### custom hotkeys
+
+| place external drawing | ctrl + shift + /       |
+| ---------------------- | ---------------------- |
+| zoom to selection      | F                      |
+| multiple copy          | ctrl + shift + alt + D |
 
 
 
@@ -55,15 +63,6 @@ current status as of 2026-12-24
 
 ### techniques
 - Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
-### Work Environment SetUp
-`ArchiCAD30_EnvProfile_2026-12-15`
-- юзер преренсы и тд взято из старого, окна настроены
-#### custom hotkeys
-
-| place external drawing | ctrl + shift + /       |
-| ---------------------- | ---------------------- |
-| zoom to selection      | F                      |
-| multiple copy          | ctrl + shift + alt + D |
 
 
 ### Покрытия для мастерпланов (Surfaces)
