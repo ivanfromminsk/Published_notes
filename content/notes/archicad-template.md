@@ -18,14 +18,18 @@ current status as of 2026-12-24
 `ArchiCAD 30 build 3001 INT` downloaded from [rutraker](https://rutracker.org/forum/viewtopic.php?t=6921056)
 
 ### Archicad MCP через Codex
+- официальный mcp не работает без подписки (или мне не удалось запустить)
+- для Клода установка аналогичная
 - Установлен [ArchiBridge MCP](https://github.com/ayoubmep/archibridge-mcp), вместе с Tapir 1.7.3 для Archicad 29/30. Для установки использованы `uv` и отдельный Python; при ошибке поиска Python указали полный путь к его исполняемому файлу.
 	- использованный промпт для установки в чате:
 	- `Install ArchiBridge to connect Codex to my Archicad:  https://github.com/ayoubmep/archibridge-mcp  Follow INSTALL.md step by step, then tell me what to do next`
 ### Addons/plugins/libs
 - ProKit - addon [download from graphisoft website](https://www.graphisoft.com/en-us/downloads/add-ons/prokit/)
+- [Monolith Migration Library](https://www.graphisoft.com/en-de/downloads/?section=monolith-template-and-library&localization=RUS&product=monolith-migration-library&platform=windows)
 - 
 
-
+# Template
+---
 
 
 
