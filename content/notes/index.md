@@ -10,6 +10,7 @@ title: Published notes
 - [[1490-reference-projects|1490 Анализ аналогичных проектов]]
 - [[1490-brief|1490 из ТЗ]]
 - [[archicad|ArchiCAD]]
+- [[best-practices-for-naming-conventions|best-practices-for-naming-conventions]]
 - [[masterplan-template|Master plan project template]]
 - [[masterplan-template-pages|Master plan project template pages]]
 - [[obsidian-teamwork-tool|Obsidian as teamwork tool]]

@@ -30,6 +30,7 @@ unlisted: true
 - [[architecture-study|01 Architecture study]]
 - [[3dsmax-exterior-scenes|3DsMax Экстерьерные сцены]]
 - [[archicad|ArchiCAD]]
+- [[best-practices-for-naming-conventions|best-practices-for-naming-conventions]]
 - [[concept-stage|OLD NOTE о концептуальной стадии проектов]]
 - [[project-file-structure|Project file structure]]
 - [[physical-models|Макеты]]

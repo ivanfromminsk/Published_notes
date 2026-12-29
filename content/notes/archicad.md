@@ -51,7 +51,7 @@ current status as of 2026-12-24
 - +- настроенные сохраненные состояния для каждого элемента (линий и тд)
 
 ### Some rules how to work with
-1. File name (ProjectName_ProjectPart_Status) [неопубликованная заметка]
+1. File name (ProjectName_ProjectPart_Status) [[best-practices-for-naming-conventions|best-practices-for-naming-conventions]]
 2. General
 	1. Fill in project info
 	2. Fill in info about the architect/company
@@ -222,7 +222,7 @@ use the “clone folder” function
 ### Articles
 - [Паттерны Архитектурного проектирования](https://habr.com/ru/articles/536998/) - guy describing how to link project parts
 - [Softculture - some archicad drawings examples](https://softculture.cc/blog/entries/articles/archicad-primery-rabochih-albomov)
-- [неопубликованная заметка]
+- [[best-practices-for-naming-conventions|best-practices-for-naming-conventions]]
 ### ArchiCAD tools
 - [Sunreel gsm for sun study](https://www.dutch.architectural.studio/sunreel2.html)
 
