@@ -44,7 +44,7 @@ current status as of 2026-12-24
 ---
 ### About template
 - [Shoegnome Open Template](https://shoegnome.com/template/)
- 
+- 
 
 ### Articles
 - 
