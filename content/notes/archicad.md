@@ -220,8 +220,9 @@ use the “clone folder” function
 - [Шаблон в ARCHICAD: от А до Я](https://isicad.ru/ru/articles.php?article_num=20908) большая статья на тему шаблона
 - [Article how to work with interior projects](https://archuser.ru/add/articles/cm_91_17.html)
 ### Articles
-- [Паттерны Архитектурного проектирования](https://habr.com/ru/articles/536998/) - gay describing how to link project parts
+- [Паттерны Архитектурного проектирования](https://habr.com/ru/articles/536998/) - guy describing how to link project parts
 - [Softculture - some archicad drawings examples](https://softculture.cc/blog/entries/articles/archicad-primery-rabochih-albomov)
+- [неопубликованная заметка]
 ### ArchiCAD tools
 - [Sunreel gsm for sun study](https://www.dutch.architectural.studio/sunreel2.html)
 
