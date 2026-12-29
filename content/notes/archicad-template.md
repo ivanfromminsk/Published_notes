@@ -39,6 +39,12 @@ current status as of 2026-12-24
 | zoom to selection      | F                      |
 | multiple copy          | ctrl + shift + alt + D |
 
+---
+
+
+
+
+
 
 # Sources
 ---
