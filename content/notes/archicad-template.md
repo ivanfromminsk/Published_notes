@@ -45,7 +45,9 @@ current status as of 2026-12-24
  - Master layouts (general sizes with & without frame)
 	- full frame
 	- simple technical frame (just date, name, maybe some exort info)
-- 
+- покрытия/штриховки/материалы
+- набор стандартных элементов и лэйблов
+- +- настроенные сохраненные состояния для каждого элемента (линий и тд)
 
 ### Some rules how to work with
 1. File name (ProjectName_ProjectPart_Status) [неопубликованная заметка]
