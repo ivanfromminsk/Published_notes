@@ -2,15 +2,13 @@
 title: ArchiCAD template
 ---
 
-- [ ] Архикад, что не так погуглить, обновить заметку. составить план ⏳ 2026-12-24
-- [ ] скачать шаблон шагоне, томик посмотреть и другие погуглить ⏳ 2026-12-24
-- [ ] на рабочем пк в общем прибраться  ⏳ 2026-12-24
-	- [x] Переустановить Архикад и плагины⏳ 2026-12-24 ✅ 2026-12-24
-	- [ ] в заметке отразить эту инфу о версии и всем что установлено к
-- [x] Настроить/сохранить рабочее окружение текущее ⏳ 2026-12-15 ✅ 2026-12-15
+- [ ] Палитру цветов обновить/настроить
+	- убрать дублирование
+	- заметку обновить текстовую
+	- в графическом виде тоже обновить (в индизайне): вариант для презентаций и большой расширенный для перьев архикада
+- [ ] Основные элементы (слои/покрытия и тд) ввести/обновить кодировку
+	- Записать принципы, мб вынести в отдельные заметки
 
----
----
 # ArchiCAD version SetUp
 ---
 current status as of 2026-12-24
@@ -227,10 +225,6 @@ use the “clone folder” function
 
 
 
-
-
-
-
 # OLD
 ---
 ---
@@ -239,9 +233,7 @@ use the “clone folder” function
 ### techniques
 - Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
 - Teamwork изучить и настроить нормально, протестировать как работает ([F1](https://help.graphisoft.com/AC/18/RUS/AC18Help/05_Collaboration/05_Collaboration-3.htm), [tutorial by graphisoft](https://www.youtube.com/playlist?list=PLnXY6vLUwlWXCCr9EWFA3TG2IHZWCLaV0))
-
 ### quick notes
-
 - should create mtl set for 3d (paints, textures for pavement and so on, also transparent mtls of different colors for everything)
 - единицы измерения настроить, чтобы были метры для мастерпланов
 - схемы в нормальном масштабе продумать как делать чтобы играться с толщиной линий и выводить сразу (с минимальным постом в индизайне)
