@@ -40,56 +40,21 @@ current status as of 2026-12-24
 | multiple copy          | ctrl + shift + alt + D |
 
 ---
+### Что было бы неплохо настроить:
+*what should be set in ArchiCAD template*
+ - Master layouts (general sizes with & without frame)
+	- full frame
+	- simple technical frame (just date, name, maybe some exort info)
+- 
 
-
-
-
-
-
-# Sources
----
-### About template
-- [Shoegnome Open Template](https://shoegnome.com/template/)
-- [David Tomic template](https://www.patreon.com/david_tomic/posts/december-edition-173856781?utm_campaign=free_member_digest&utm_source=post_link&post_id=173856781&utm_id=eccec160-4542-4c2c-8a49-43a1131acdc9&utm_medium=email) - not open but could be useful to go thought
-- [Шаблон в ARCHICAD: от А до Я](https://isicad.ru/ru/articles.php?article_num=20908) большая статья на тему шаблона
-- [Article how to work with interior projects](https://archuser.ru/add/articles/cm_91_17.html)
-### Articles
-- [Паттерны Архитектурного проектирования](https://habr.com/ru/articles/536998/) - gay describing how to link project parts
-- [Softculture - some archicad drawings examples](https://softculture.cc/blog/entries/articles/archicad-primery-rabochih-albomov)
-### ArchiCAD tools
-- [Sunreel gsm for sun study](https://www.dutch.architectural.studio/sunreel2.html)
-
-
-
-
-
-
-
-
-# OLD
----
----
-[неопубликованная заметка]
-
-## ArchiCAD template components list
-what should be set in ArchiCAD template
-
-1. Master layouts (general sizes with & without frame)
-	1. full frame
-	2. simple technical frame (just date, name, maybe some exort info)
-
-## Some new ideas for work in ArchiCAD from 2026 12 +
-Получил пример проекта от Дмитрия и попросил у Виктора
-- [ ] напомнить еще раз Виктору про файл с рабочкой в архикаде
-
-- Teamwork изучить и настроить нормально, протестировать как работает ([F1](https://help.graphisoft.com/AC/18/RUS/AC18Help/05_Collaboration/05_Collaboration-3.htm), [tutorial by graphisoft](https://www.youtube.com/playlist?list=PLnXY6vLUwlWXCCr9EWFA3TG2IHZWCLaV0))
-- Переделать рабочие окружение для последней версии (выписать все нужно и переделать с нуля, горячие клавиши создать дополнительные для модулей и тд) // из-за некорректной работы окружения из предыдущей версии
-- использовать префикс MOD_ для слоев с модулями и других упоминаниях модулей в проекте
-
-### techniques
-- Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
-
-
+### Some rules how to work with
+1. File name (ProjectName_ProjectPart_Status) [[]]
+2. General
+	1. Fill in project info
+	2. Fill in info about the architect/company
+	3. Set project preview (regulary)
+3. Model
+	1. Storeys - do not name it  
 ### Покрытия для мастерпланов (Surfaces)
 
 22.12.2026 в проекте `1490_Masterplan.pln` сформирован набор из **48 покрытий** для схематичных 3D-видов и аксонометрий. В атрибутах Surfaces создана папка `мастерплан`, в которую перенесён весь набор. Источник цветов — [неопубликованная заметка].
@@ -158,27 +123,7 @@ what should be set in ArchiCAD template
 - Цвет задаётся по HEX исходной палитры или по промежуточному оттенку соответствующего семейства.
 
 Все покрытия используют одинаковые параметры отражения, чтобы сохранить согласованный вид в 3D. Для основной аксонометрии предусмотрены шалфейный рельеф, белые здания, светло-серые дороги и песочные пешеходные связи. Более насыщенные цвета используются локально. Набор предназначен для дальнейшего включения в шаблон мастерплана.
-
-### quick notes
-- archicad layer should be empty
-- path should be relative
-- should create mtl set for 3d (paints, textures for pavement and so on, also transparent mtls of different colors for everything)
-- единицы измерения настроить, чтобы были метры для мастерпланов
-- схемы в нормальном масштабе продумать как делать чтобы играться с толщиной линий и выводить сразу (с минимальным постом в индизайне)
-
----
-
-
-## Some rules how to work with
-1. File name (ProjectName_ProjectPart_Status)
-2. General
-	1. Fill in project info
-	2. Fill in info about the architect/company
-	3. Set project preview (regulary)
-3. Model
-	1. Storeys - do not name it  
-
-## Layers
+### Layers
 It is better not to store content in an Archicad file, keep it as small as possible, and use auto update for imported dwg/pdf/images - relative paths 
 1. Folders
 	1. Documentation
@@ -205,7 +150,7 @@ It is better not to store content in an Archicad file, keep it as small as possi
 5. OBJ
 6. DIM
 
-## Layer combination
+### Layer combination
 1. 0                                               // use during modeling
 	1. 0 | Drafting
 	2. 0 | Model - 3D
@@ -228,12 +173,12 @@ It is better not to store content in an Archicad file, keep it as small as possi
 7. 6 ----- ----- ----- -----             // tests, forces 
 	1. 6 | 
 
-## Pen sets
+### Pen sets
 use as little as possible (for line thickness only, same colors)
-## Graffic override
+### Graffic override
 use to set graphics
-## 3d stiles
-## Structure of view map
+### 3d stiles
+### Structure of view map
 - F_Folder
 - W_Worksheet
 - 3D_
@@ -263,3 +208,49 @@ use the “clone folder” function
 	4. Detailed colored elevation
 	5. 3D views, cameras, etc
 5. (F) Schedules and Indexes
+
+# Sources
+---
+### About template
+- [Shoegnome Open Template](https://shoegnome.com/template/)
+- [David Tomic template](https://www.patreon.com/david_tomic/posts/december-edition-173856781?utm_campaign=free_member_digest&utm_source=post_link&post_id=173856781&utm_id=eccec160-4542-4c2c-8a49-43a1131acdc9&utm_medium=email) - not open but could be useful to go thought
+- [Шаблон в ARCHICAD: от А до Я](https://isicad.ru/ru/articles.php?article_num=20908) большая статья на тему шаблона
+- [Article how to work with interior projects](https://archuser.ru/add/articles/cm_91_17.html)
+### Articles
+- [Паттерны Архитектурного проектирования](https://habr.com/ru/articles/536998/) - gay describing how to link project parts
+- [Softculture - some archicad drawings examples](https://softculture.cc/blog/entries/articles/archicad-primery-rabochih-albomov)
+### ArchiCAD tools
+- [Sunreel gsm for sun study](https://www.dutch.architectural.studio/sunreel2.html)
+
+
+
+
+
+
+
+
+# OLD
+---
+---
+[неопубликованная заметка]
+
+### techniques
+- Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
+- Teamwork изучить и настроить нормально, протестировать как работает ([F1](https://help.graphisoft.com/AC/18/RUS/AC18Help/05_Collaboration/05_Collaboration-3.htm), [tutorial by graphisoft](https://www.youtube.com/playlist?list=PLnXY6vLUwlWXCCr9EWFA3TG2IHZWCLaV0))
+
+
+
+### quick notes
+
+- should create mtl set for 3d (paints, textures for pavement and so on, also transparent mtls of different colors for everything)
+- единицы измерения настроить, чтобы были метры для мастерпланов
+- схемы в нормальном масштабе продумать как делать чтобы играться с толщиной линий и выводить сразу (с минимальным постом в индизайне)
+
+---
+
+
+
+
+
+
+
