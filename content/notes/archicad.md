@@ -150,9 +150,9 @@ It is better not to store content in an Archicad file, keep it as small as possi
 	9. SA_
 	10. SI_
 3. Layers extensions
-4. 2D
-5. OBJ
-6. DIM
+	1. 2D
+	2. OBJ
+	3. DIM
 
 ### Layer combination
 1. 0                                               // use during modeling
