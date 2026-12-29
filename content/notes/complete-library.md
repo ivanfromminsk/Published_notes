@@ -29,7 +29,7 @@ unlisted: true
 
 - [[architecture-study|01 Architecture study]]
 - [[3dsmax-exterior-scenes|3DsMax Экстерьерные сцены]]
-- [[archicad-template|ArchiCAD template]]
+- [[archicad|ArchiCAD]]
 - [[concept-stage|OLD NOTE о концептуальной стадии проектов]]
 - [[project-file-structure|Project file structure]]
 - [[physical-models|Макеты]]

@@ -1,5 +1,5 @@
 ---
-title: ArchiCAD template
+title: ArchiCAD
 ---
 
 - [ ] Палитру цветов обновить/настроить

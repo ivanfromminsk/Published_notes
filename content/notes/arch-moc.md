@@ -12,7 +12,7 @@ unlisted: true
 **[неопубликованная заметка]** — общие цели, навыки и направления изучения.
 
 - **Метод проектирования:** [[architecture-study|01 Architecture study]] · [[project-file-structure|Project file structure]] · [[physical-models|Макеты]]
-- **BIM и визуализация:** [неопубликованная заметка] · [[archicad-template|ArchiCAD template]] · [[3dsmax-exterior-scenes|3DsMax Экстерьерные сцены]]
+- **BIM и визуализация:** [неопубликованная заметка] · [[archicad|ArchiCAD]] · [[3dsmax-exterior-scenes|3DsMax Экстерьерные сцены]]
 - **AI в архитектуре:** [неопубликованная заметка]
 - **Профессиональные размышления:** [неопубликованная заметка]
 
