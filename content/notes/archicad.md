@@ -35,8 +35,9 @@ current status as of 2026-12-24
 `ArchiCAD30_EnvProfile_2026-12-24` - smth wrong with env import (workspace shifting a bit)
 #### custom hotkeys
 
-| place external drawing | ctrl + shift + /       |
+| command                | key                    |
 | ---------------------- | ---------------------- |
+| place external drawing | ctrl + shift + /       |
 | zoom to selection      | F                      |
 | multiple copy          | ctrl + shift + alt + D |
 
