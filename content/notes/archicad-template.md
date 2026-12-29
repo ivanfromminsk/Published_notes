@@ -48,7 +48,7 @@ current status as of 2026-12-24
 - 
 
 ### Some rules how to work with
-1. File name (ProjectName_ProjectPart_Status) [[]]
+1. File name (ProjectName_ProjectPart_Status) [неопубликованная заметка]
 2. General
 	1. Fill in project info
 	2. Fill in info about the architect/company
