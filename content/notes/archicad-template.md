@@ -238,15 +238,11 @@ use the “clone folder” function
 - Terrain by servey's data [tuturial](https://www.youtube.com/watch?v=YbGwulsYO7M)
 - Teamwork изучить и настроить нормально, протестировать как работает ([F1](https://help.graphisoft.com/AC/18/RUS/AC18Help/05_Collaboration/05_Collaboration-3.htm), [tutorial by graphisoft](https://www.youtube.com/playlist?list=PLnXY6vLUwlWXCCr9EWFA3TG2IHZWCLaV0))
 
-
-
 ### quick notes
 
 - should create mtl set for 3d (paints, textures for pavement and so on, also transparent mtls of different colors for everything)
 - единицы измерения настроить, чтобы были метры для мастерпланов
 - схемы в нормальном масштабе продумать как делать чтобы играться с толщиной линий и выводить сразу (с минимальным постом в индизайне)
-
----
 
 
 
