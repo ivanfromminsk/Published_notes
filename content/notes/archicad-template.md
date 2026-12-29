@@ -40,6 +40,22 @@ current status as of 2026-12-24
 | multiple copy          | ctrl + shift + alt + D |
 
 
+# Sources
+---
+### About template
+- [Shoegnome Open Template](https://shoegnome.com/template/)
+ 
+
+### Articles
+- 
+
+
+Пару хороших статей на хабре по запросу в поиске архикад: 
+https://habr.com/ru/search/?q=archicad&target_type=posts&order=relevance
+
+
+### ArchiCAD tools
+- [Sunreel gsm for sun study](https://www.dutch.architectural.studio/sunreel2.html)
 
 
 
@@ -149,18 +165,6 @@ what should be set in ArchiCAD template
 - схемы в нормальном масштабе продумать как делать чтобы играться с толщиной линий и выводить сразу (с минимальным постом в индизайне)
 
 ---
-## Sources
- [Shoegnome Open Template](https://shoegnome.com/template/)
- 
-
-Based on the Archicad 27 default template and
-
-Пару хороших статей на хабре по запросу в поиске архикад: 
-https://habr.com/ru/search/?q=archicad&target_type=posts&order=relevance
-
-
-### ArchiCAD tools
-- [Sunreel gsm for sun study](https://www.dutch.architectural.studio/sunreel2.html)
 
 
 ## Some rules how to work with
