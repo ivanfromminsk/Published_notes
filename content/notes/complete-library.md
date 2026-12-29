@@ -19,10 +19,6 @@ unlisted: true
 - [[english-tongue-twisters|Английские скороговорки]]
 - [[german-study-plan|Немецкий примерный план]]
 
-## Personal/02 Areas
-
-- [[daria-possible-meets|Список возможных активностей с Дарьей]]
-
 ## Work/01 Index
 
 - [[302-positioning|302 Positioning]]
