@@ -44,10 +44,12 @@ current status as of 2026-12-24
 ---
 ### About template
 - [Shoegnome Open Template](https://shoegnome.com/template/)
-- 
+- [David Tomic template](https://www.patreon.com/david_tomic/posts/december-edition-173856781?utm_campaign=free_member_digest&utm_source=post_link&post_id=173856781&utm_id=eccec160-4542-4c2c-8a49-43a1131acdc9&utm_medium=email) - not open but could be useful to go thought
 
 ### Articles
-- 
+- [Паттерны Архитектурного проектирования](https://habr.com/ru/articles/536998/) - gay describing how to link project parts
+- [Softculture - some archicad drawings examples](https://softculture.cc/blog/entries/articles/archicad-primery-rabochih-albomov)
+- Softculture - 
 
 
 Пару хороших статей на хабре по запросу в поиске архикад: 
