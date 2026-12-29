@@ -231,7 +231,6 @@ use the “clone folder” function
 
 # OLD
 ---
----
 [неопубликованная заметка]
 
 ### techniques
