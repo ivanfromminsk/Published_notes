@@ -10,7 +10,6 @@ unlisted: true
 
 - [[file-system-rules|File System Rules]]
 - [[youtube-playlists|Youtube playlists]]
-- [[saved-references|Сохранненое]]
 - [[reading-list|Список книг]]
 - [[film-list|Список фильмов]]
 
